@@ -1,0 +1,6 @@
+[project]
+name="puppy-secrets"
+version="1.0.0"
+description="小狗密钥库：本地加密密钥管理，项目/环境分组、版本历史、审计日志与 .env 导入导出"
+requires-python=">=3.9"
+dependencies=[]
